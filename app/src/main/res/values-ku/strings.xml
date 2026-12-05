@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wêneyan</string>
+
+    <string name="reels_title">Hêlkat</string>
+    <string name="albums_title">Albûm</string>
+    <string name="categories_title">Kategorî</string>
+    <string name="library_title">Pirtûkxane</string>
+    <string name="album_favorites">Pir bikarhatî</string>
+    <string name="album_trash">Gilêşdank</string>
+    <string name="album_reels">Hêlkat</string>
+    <string name="album_photos">Wêneyan</string>
+    <string name="album_videos">Vîdeo</string>
+    <string name="media_info_unknown">Nenas</string>
+    <string name="media_info_add_description_hint">Daxuyaniyekê lê zêde bike</string>
+    <string name="media_info_location_loading_placeholder">Tê barkirin…</string>
+    <string name="media_info_location_open_with">Ji bo dîtina cihî</string>
+    <string name="intent_action_not_supported">Kirin nayê piştgirîkirin</string>
+    <string name="intent_media_not_found">Tu medya nehat dîtin</string>
+    <string name="intent_media_type_not_found">Cureyê medyayê nehat dîtin</string>
+    <string name="intent_media_type_not_supported">Cureyê medyayê nayê piştgirîkirin</string>
+    <string name="intent_no_system_wallpaper_cropper_available">Jêkerê pergalê ne berdest e</string>
+    <string name="file_action_add_to_favorites">Li pir bikarhatiyan zêde bike</string>
+    <string name="file_action_delete_forever">Bi tevahî jê bibe</string>
+    <string name="file_action_edit">Saz bike</string>
+    <string name="file_action_empty_trash">Gilêşdankê vala bike</string>
+    <string name="file_action_information">Agahî</string>
+    <string name="file_action_move_to_trash">Bibe gilêşdankê</string>
+    <string name="file_action_remove_from_favorites">Ji pir bikarhatiyan rake</string>
+    <string name="file_action_restore_from_trash">Ji gilêşdankê vegerîne</string>
+    <string name="file_action_share">Parve bike</string>
+    <string name="file_action_use_as">Wek ... bi kar bîne</string>
+    <string name="file_action_undo_action">Vegire</string>
+    <string name="no_media">Medya tune ye</string>
+    <string name="pick_a_photo">Wêneyekê hilbijêre</string>
+    <string name="pick_a_video">Vîdeoyekê hilbijêre</string>
+    <string name="pick_a_media">Medyayê hilbijêre</string>
+    <string name="picker_done">Qediya</string>
+    <string name="set_wallpaper_label">Kaxeza dîwêr</string>
+    <string name="set_wallpaper">Kaxeza dîwêr mîheng bike</string>
+    <string name="warning_bin_time_period">Pel dê piştî 30 rojan bi awayekî mayînde bên jêbirin.</string>
+    <string name="motion_photo_show_video">Vîdeoyê nîşan bide</string>
+    <string name="motion_photo_show_photo">Wêneyê nîşan bide</string>
+    <string name="title_activity_settings">Mîheng</string>
+    <string name="general_header">Giştî</string>
+    <string name="video_header">Vîdeo</string>
+    <string name="edge_tap_navigation_enable_title">Geryana bi destlêdana qeraxê</string>
+    <string name="edge_tap_navigation_enabled_description">Ji bo gerîna di navbera medyayê de, li qeraxa çepê an rastê ya ekranê dest lê bidin</string>
+    <string name="double_tap_to_seek_enabled_title">Destlêdana ducarî ya ji bo bazdanê çalak bike</string>
+    <string name="double_tap_to_seek_enabled_description">Ji bo ku hûn bi paş an bi pêş ve bazdin, li aliyê çepê an rastê yê vîdeoyê du caran dest lê bidin</string>
+    <string name="double_tap_to_seek_seconds_title">Maweya destlêdana ducarî ya ji bo bazdanê</string>
+    <string name="double_tap_to_seek_seconds_description">Hejmarê sanîyeyên ku dê bi destlêdana ducarî ya li ser vîdeoyê bên bazdan</string>
+    <string name="hide_native_seek_buttons_title">Bişkojên bazdanê yên herêmî veşêre</string>
+    <string name="hide_native_seek_buttons_description">Bişkojên paşvebirin û pêşvebirina lezgîn ji kontrolên lîstinê ya vîdeoyê veşêre</string>
+    <string name="remember_video_playback_position_enabled_title">Cîhê lîstinê bi bîr bîne</string>
+    <string name="remember_video_playback_position_enabled_description">Vîdeoyan ji cîhê herî dawî ku hatine rawestandin bidomîne</string>
+    <string name="about_photos">Derbarê Wêneyan de</string>
+    <string name="app_version">Guhertoya %s</string>
+    <string name="copyright">Copyright © 2026 Moroccan Open Source Apps (MOSA)</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">%d hêman</item>
+        <item quantity="other">%d hêman</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">Ma hûn dixwazin ev pel bi awayekî mayînde bê jêbirin?</item>
+        <item quantity="other">Ma hûn dixwazin %d pel bi awayekî mayînde bên jêbirin?</item>
+    </plurals>
+    <plurals name="delete_file_forever_successful">
+        <item quantity="one">Pel bi awayekî mayînde hat jêbirin</item>
+        <item quantity="other">%d pel bi awayekî mayînde hatin jêbirin</item>
+    </plurals>
+    <plurals name="delete_file_forever_unsuccessful">
+        <item quantity="one">Pel bi awayekî mayînde nehat jêbirin</item>
+        <item quantity="other">%d pel bi awayekî mayînde nehatin jêbirin</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">Ma hûn piştrast in ku dixwazin ev pel bibe gilêşdankê?</item>
+        <item quantity="other">Ma hûn piştrast in ku dixwazin %d pel bibin gilêşdankê?</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">Pel bir gilêşdankê hat</item>
+        <item quantity="other">%d pel birin gilêşdankê</item>
+    </plurals>
+    <plurals name="move_file_to_trash_unsuccessful">
+        <item quantity="one">Pel nehat birin gilêşdankê</item>
+        <item quantity="other">%d pel nehatin birin gilêşdankê</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">Ma hûn piştrast in ku dixwazin ev pel ji gilêşdankê bê vegerandin?</item>
+        <item quantity="other">Ma hûn piştrast in ku dixwazin %d pel ji gilêşdankê bên vegerandin?</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_successful">
+        <item quantity="one">Pel ji gilêşdankê hat vegerandin</item>
+        <item quantity="other">%d pel ji gilêşdankê hatin vegerandin</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">Pel ji gilêşdankê nehat vegerandin</item>
+        <item quantity="other">%d pel ji gilêşdankê nehatin vegerandin</item>
+    </plurals>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">%d hat hilbijartin</item>
+        <item quantity="other">%d hatin hilbijartin</item>
+    </plurals>
+</resources>

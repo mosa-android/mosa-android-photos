@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="app_name">Fotoğraflar</string>
+    <string name="app_permissions_toast">Kullanıcı izinleri vermedi.</string>
+    <string name="reels_title">Zaman çizelgesi</string>
+    <string name="albums_title">Albümler</string>
+    <string name="categories_title">Kategoriler</string>
+    <string name="library_title">Kütüphane</string>
+    <string name="album_favorites">Sık Kullanılanlar</string>
+    <string name="album_trash">Çöp Kutusu</string>
+    <string name="album_reels">Zaman çizelgesi</string>
+    <string name="album_photos">Fotoğraflar</string>
+    <string name="album_videos">Videolar</string>
+    <plurals name="album_thumbnail_items">
+        <item quantity="one">%d öge</item>
+        <item quantity="other">%d öge</item>
+    </plurals>
+    <plurals name="delete_file_forever_confirm_message">
+        <item quantity="one">Bu dosyayı kalıcı olarak silmek istiyor musunuz?</item>
+        <item quantity="other">%d dosyayı kalıcı olarak silmek istiyor musunuz?</item>
+    </plurals>
+    <plurals name="delete_file_forever_successful">
+        <item quantity="one">Dosya kalıcı olarak silindi</item>
+        <item quantity="other">%d dosya kalıcı olarak silindi</item>
+    </plurals>
+    <plurals name="delete_file_forever_unsuccessful">
+        <item quantity="one">Dosya kalıcı olarak silinemedi</item>
+        <item quantity="other">%d dosya kalıcı olarak silinemedi</item>
+    </plurals>
+    <plurals name="move_file_to_trash_confirm_message">
+        <item quantity="one">Dosyayı çöp kutusuna taşımak istediğinize emin misiniz?</item>
+        <item quantity="other">%d dosyayı çöp kutusuna taşımak istediğinize emin misiniz?</item>
+    </plurals>
+    <plurals name="move_file_to_trash_successful">
+        <item quantity="one">Dosya çöp kutusuna taşındı</item>
+        <item quantity="other">%d dosya çöp kutusuna taşındı</item>
+    </plurals>
+    <plurals name="move_file_to_trash_unsuccessful">
+        <item quantity="one">Dosya çöp kutusuna taşınamadı</item>
+        <item quantity="other">%d dosya çöp kutusuna taşınamadı</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_confirm_message">
+        <item quantity="one">Dosyayı çöp kutusundan geri yüklemek istediğinize emin misiniz?</item>
+        <item quantity="other">%d dosyayı çöp kutusundan geri yüklemek istediğinize emin misiniz?</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_successful">
+        <item quantity="one">Dosya çöp kutusundan geri yüklendi</item>
+        <item quantity="other">%d dosya çöp kutusundan geri yüklendi</item>
+    </plurals>
+    <plurals name="restore_file_from_trash_unsuccessful">
+        <item quantity="one">Dosya çöp kutusundan geri yüklenemedi</item>
+        <item quantity="other">%d dosya çöp kutusundan geri yüklenemedi</item>
+    </plurals>
+    <string name="manage_media_permission_title">Medya izinlerini yönet</string>
+    <string name="manage_media_permission_message">Resim ve videolarınızı daha iyi yönetmesi için uygulamaya medya dosyalarınızı yönetme izni verin</string>
+    <string name="media_info_unknown">Bilinmeyen</string>
+    <string name="media_info_add_description_hint">Bir açıklama ekle</string>
+    <string name="media_info_write_description_failed">Medyanın açıklaması değiştirilemedi</string>
+    <string name="media_info_location_loading_placeholder">Yükleniyor…</string>
+    <string name="media_info_location_open_with">Konumu görüntülemek için</string>
+    <string name="intent_action_not_supported">Eylem desteklenmiyor</string>
+    <string name="intent_media_not_found">Medya bulunamadı</string>
+    <string name="intent_media_type_not_found">Medya türü bulunamadı</string>
+    <string name="intent_media_type_not_supported">Medya türü desteklenmiyor</string>
+    <string name="intent_no_system_wallpaper_cropper_available">Sistem kırpıcı mevcut değil</string>
+    <string name="intent_wallpaper_cannot_be_changed">Duvar kâğıdı değiştirilemiyor</string>
+    <string name="file_action_add_to_favorites">Sık kullanılanlara ekle</string>
+    <string name="file_action_delete_forever">Tamamen sil</string>
+    <string name="file_action_edit">Düzenle</string>
+    <string name="file_action_empty_trash">Çöp kutusunu boşalt</string>
+    <string name="file_action_information">Bilgi</string>
+    <string name="file_action_move_to_trash">Çöp kutusuna taşı</string>
+    <string name="file_action_remove_from_favorites">Sık kullanılanlardan kaldır</string>
+    <string name="file_action_restore_from_trash">Çöp kutusundan geri yükle</string>
+    <string name="file_action_share">Paylaş</string>
+    <string name="file_action_use_as">Olarak kullanın</string>
+    <string name="file_action_undo_action">Geri al</string>
+    <string name="no_media">Medya yok</string>
+    <plurals name="thumbnail_selection_count">
+        <item quantity="one">%d seçildi</item>
+        <item quantity="other">%d seçildi</item>
+    </plurals>
+    <string name="pick_a_photo">Bir fotoğraf seç</string>
+    <string name="pick_a_video">Bir video seç</string>
+    <string name="pick_a_media">Medya seç</string>
+    <string name="picker_done">Bitti</string>
+    <string name="set_wallpaper_label">Duvar kâğıdı</string>
+    <string name="set_wallpaper">Duvar kâğıdını ayarla</string>
+    <string name="set_wallpaper_dialog_title">Duvar kâğıdının ayarlanacağı yer</string>
+    <string name="set_wallpaper_home_screen">Ana ekran</string>
+    <string name="set_wallpaper_lock_screen">Kilit ekranı</string>
+    <string name="set_wallpaper_both">Ana ekran ve kilit ekranı</string>
+    <string name="warning_bin_time_period">Dosyalar 30 gün sonra kalıcı bir şekilde silinecektir.</string>
+    <string name="motion_photo_show_video">Videoyu göster</string>
+    <string name="motion_photo_show_photo">Fotoğrafı göster</string>
+    <string name="title_activity_settings">Ayarlar</string>
+    <string name="general_header">Genel</string>
+    <string name="video_header">Video</string>
+    <string name="edge_tap_navigation_enable_title">Kenara dokunarak gezinme</string>
+    <string name="edge_tap_navigation_enabled_description">Medyalar arasında gezinmek için ekranın sol veya sağ kenarına dokunun</string>
+    <string name="double_tap_to_seek_enabled_title">Atlamak için çift dokunmayı etkinleştir</string>
+    <string name="double_tap_to_seek_enabled_description">Geri veya ileri atlamak için videonun sol veya sağ tarafına çift dokunun</string>
+    <string name="double_tap_to_seek_seconds_title">Atlama için çift dokunma süresi</string>
+    <string name="double_tap_to_seek_seconds_description">Videoya çift dokunulduğunda atlanacak saniye sayısı</string>
+    <string name="hide_native_seek_buttons_title">Yerel atlama düğmelerini gizle</string>
+    <string name="hide_native_seek_buttons_description">Video oynatıcı denetimlerinden geri ve hızlı ileri sarma düğmelerini gizle</string>
+    <string name="remember_video_playback_position_enabled_title">Oynatma konumunu hatırla</string>
+    <string name="remember_video_playback_position_enabled_description">Videoları en son durdurulan konumdan sürdür</string>
+    <string name="about_photos">Fotoğraflar Hakkında</string>
+    <string name="app_version">%s Sürümü</string>
+    <string name="copyright">Telif hakkı © 2026 Moroccan Open Source Apps (MOSA)</string>
+</resources>
