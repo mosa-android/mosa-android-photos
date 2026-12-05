@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+<<<<<<< HEAD
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="app_name">Fotos</string>
     <string name="app_permissions_toast">Permisos no otorgados por el usuario.</string>
@@ -110,3 +111,25 @@
     <string name="app_version">Versión %s</string>
     <string name="copyright">Copyright © 2026 Moroccan Open Source Apps (MOSA)</string>
 </resources>
+=======
+<resources>
+    <string name="app_name">Calculadora</string>
+    <string name="if_calc_nan">Aún no has escrito nada en la calculadora</string>
+    <string name="options_app">Más opciones</string>
+    <string name="theme">Tema</string>
+    <string name="continue1">Continuar</string>
+    <string name="no_last_calculation">No hay cálculos guardados</string>
+    <string name="delete">Borrar</string>
+    <string name="history">Historial</string>
+    <string name="done">Hecho</string>
+    <string name="choose_theme">Elija el tema que prefiera</string>
+    <string name="as_a_system">Seguir el sistema</string>
+    <string name="dark_theme">Tema oscuro</string>
+    <string name="light_mode">Tema claro</string>
+    <string name="scientific">Científico</string>
+    <string name="numeric">Numérico</string>
+    <string name="clear_history">Borrar historial</string>
+
+
+</resources>
+>>>>>>> 0b34b0b31c4cdf22f1267ae823c33e98f5f8a43b

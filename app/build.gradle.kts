@@ -1,5 +1,6 @@
 plugins {
     alias(libs.plugins.android.application)
+<<<<<<< HEAD
     alias(libs.plugins.lineageos.generatebp)
 }
 
@@ -21,11 +22,32 @@ android {
 
             isShrinkResources = true
 
+=======
+}
+
+android {
+    namespace = "org.mosa.calculator"
+    compileSdk = 37
+
+    defaultConfig {
+        applicationId = "org.mosa.calculator"
+        minSdk = 36
+        targetSdk = 37
+        versionCode = 17000101
+        versionName = "17.0.1.1"
+
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+    }
+    buildTypes {
+        release {
+            isMinifyEnabled = false
+>>>>>>> 0b34b0b31c4cdf22f1267ae823c33e98f5f8a43b
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
         }
+<<<<<<< HEAD
 
         debug {
             // Append .dev to package name so we won't conflict with AOSP build.
@@ -98,3 +120,28 @@ generateBp {
         }
     }
 }
+=======
+        debug {
+            applicationIdSuffix = ".dev"
+        }
+    }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_1_8
+        targetCompatibility = JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+
+    implementation(libs.appcompat)
+    implementation(libs.material)
+    implementation(libs.activity)
+    implementation(libs.constraintlayout)
+    implementation(libs.mariuszgromada.mathparser.org.mxparser)
+    implementation(libs.mediarouter)
+    implementation(libs.gson)
+    implementation(libs.json)
+    implementation(libs.security.crypto)
+    implementation(libs.viewpager2)
+}
+>>>>>>> 0b34b0b31c4cdf22f1267ae823c33e98f5f8a43b

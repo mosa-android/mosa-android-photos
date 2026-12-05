@@ -1,7 +1,16 @@
 *.iml
 .gradle
 /local.properties
+<<<<<<< HEAD
 /.idea
+=======
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+>>>>>>> 0b34b0b31c4cdf22f1267ae823c33e98f5f8a43b
 .DS_Store
 /build
 /captures
